@@ -1,0 +1,13 @@
+from prompts import system_prompt
+
+
+def ask_ai(client, model_name, messages):
+    return "I'M JUST A ROBOT"
+
+
+def main():
+    print("I'M JUST A ROBOT")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,30 @@
+uv run calculator/main.py "3 + 7 * 2"uv run calculator/main.py "3 + 7 * 2"uv run calculator/main.py "3 + 7 * 2"uv run calculator/main.py "3 + 7 * 2"ببااثقuser@DESKTOP-QADU3Q2:~/aiagent$ nano main.py
+user@DESKTOP-QADU3Q2:~/aiagent$ nano main.py
+user@DESKTOP-QADU3Q2:~/aiagent$ nano main.py
+user@DESKTOP-QADU3Q2:~/aiagent$ calculator/pkg/calculator.py
+-bash: calculator/pkg/calculator.py: Permission denied
+user@DESKTOP-QADU3Q2:~/aiagent$ nano calculator/pkg/calculator.py
+user@DESKTOP-QADU3Q2:~/aiagent$ nano calculator/pkg/calculator.py
+
+
+user@DESKTOP-QADU3Q2:~/aiagent$ nano main.pyself.precedence[operators[-1]] >= self.precedence[token]
+user@DESKTOP-QADU3Q2:~/aiagent$ nano calculator/pkg/calculator.py
+user@DESKTOP-QADU3Q2:~/aiagent$ nano main.pyself.precedence[operators[-1]] >= self.precedence[
+
+
+user@DESKTOP-QADU3Q2:~/aiagent$ nano main.py
+user@DESKTOP-QADU3Q2:~/aiagent$ nano main.py
+user@DESKTOP-QADU3Q2:~/aiagent$ nano main.py
+user@DESKTOP-QADU3Q2:~/aiagent$ calculator/pkg/calculator.py
+-bash: calculator/pkg/calculator.py: Permission denied
+user@DESKTOP-QADU3Q2:~/aiagent$ nano calculator/pkg/calculator.py
+user@DESKTOP-QADU3Q2:~/aiagent$ nano calculator/pkg/calculator.py
+
+
+user@DESKTOP-QADU3Q2:~/aiagent$ nano main.pyself.precedence[operators[-1]] >= self.precedence[token]
+user@DESKTOP-QADU3Q2:~/aiagent$ nano calculator/pkg/calculator.py
+user@DESKTOP-QADU3Q2:~/aiagent$ nano main.pyself.precedence[operators[-1]] >= self.precedence[
+
+
+
+
